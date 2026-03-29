@@ -5,9 +5,16 @@ description = "An MCP server that bridges LLMs to the Ceedling C unit testing fr
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
+authors = [
+    {name = "YahyaYozo"},
+]
 dependencies = [
     "mcp[cli]>=1.0.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/YahyaYozo/ceedling-mcp-server"
+Repository = "https://github.com/YahyaYozo/ceedling-mcp-server"
 
 [project.scripts]
 ceedling-mcp = "ceedling_mcp.server:main"
