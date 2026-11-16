@@ -1,4 +1,5 @@
 # Ceedling MCP Server
+[![Ceedling MCP server](https://mcprush.com/badge/ceedling-mcp/card.svg)](https://mcprush.com/to/ceedling-mcp?ref=badge)
 
 An MCP (Model Context Protocol) server that bridges LLMs to the **Ceedling** C unit testing framework. Designed for zero-setup execution via `uvx`.
 
